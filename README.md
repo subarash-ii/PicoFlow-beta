@@ -6,6 +6,7 @@
 
 [![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?logo=micropython&logoColor=white)](https://micropython.org)
 [![Raspberry Pi Pico](https://img.shields.io/badge/Raspberry_Pi_Pico-A22846?logo=raspberrypi&logoColor=white)](https://www.raspberrypi.com/products/raspberry-pi-pico/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](./LICENCE)
 
 [About](#about) · [Installation](#-installation) · [Writing scripts](#-writing-scripts) · [Wiring](#-wiring)
 
@@ -118,4 +119,6 @@ PicoFlow-beta/
                        # keyboard typing helpers and exit-button watcher
 ```
 
-<!-- TODO: no LICENSE file found in this repository — add one (e.g. MIT) and update this section + add a license badge. -->
+## License
+
+Distributed under the [MIT](./LICENCE) license.
